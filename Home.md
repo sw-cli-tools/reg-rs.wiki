@@ -46,6 +46,8 @@ flowchart LR
 | [[AI Features]] | AI-powered test creation and failure analysis |
 | [[Web Status Server]] | Real-time monitoring dashboard |
 | [[Shell Aliases]] | Shell integration and tab completion |
+| [[Testing]] | Unit tests, integration tests, and dogfooding |
+| [[Benchmarking]] | Criterion benchmarks and performance measurement |
 | [[Development]] | Contributing, testing, and code quality |
 
 ## Quick Example
